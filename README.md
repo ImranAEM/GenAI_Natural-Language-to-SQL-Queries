@@ -21,7 +21,7 @@ This exercise helps develop practical skills in integrating LLMs with databases,
     │
     ├─ genai_sql.py         # Python script that handles NL-to-SQL conversion
     ├─ requirements.txt     # Project dependencies (e.g., OpenAI/Gemini SDK, sqlite3)
-    ├─ data  # Example SQLite database used for testing
+    ├─ data                 # Example SQLite database used for testing
     ├─ .venv/               # Python virtual environment
     └─ README.md            # Project documentation
 
@@ -44,10 +44,7 @@ This exercise helps develop practical skills in integrating LLMs with databases,
 
 * Load a predefined SQLite database and explore its schema.
 
-* Design prompt templates for the LLM:
-
-"You are a SQL assistant. Given a database schema and a natural language request, write the correct SQL query to answer it. Only use the given schema."
-
+* Design prompt templates for the LLM
 
 * Connect Python to the database, execute the generated queries, and return results.
 
